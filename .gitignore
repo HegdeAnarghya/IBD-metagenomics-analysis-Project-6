@@ -1,0 +1,47 @@
+# ── Large data files ───────────────────────────────────────────────────────
+data/*.biom
+data/*.biom.gz
+data/*.npz
+data/*.tsv
+data/hmp2_metadata.csv
+data/*.xlsx
+
+# Keep small generated text files
+!data/metabolite_ids.txt
+!data/metabolite_ids_filtered.txt
+!data/sample_ids.txt
+!data/metabolomics_metadata.csv
+
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Jupyter ────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS / editors ───────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ── Conda / virtual envs ───────────────────────────────────────────────────
+.env
+.venv
+env/
+venv/
+
+# ── Logs / temp ────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
